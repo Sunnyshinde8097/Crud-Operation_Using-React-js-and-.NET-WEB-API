@@ -1,0 +1,18 @@
+//Create Database
+Create database CrudEmployee
+
+//Use Database
+Use CrudEmployee
+
+//Create Table
+CREATE TABLE Employees (
+    Id INT IDENTITY(1,1) PRIMARY KEY,   
+    Name NVARCHAR(100) NOT NULL,      
+    Email NVARCHAR(150) NOT NULL UNIQUE,
+    Phone NVARCHAR(20) NULL,          
+    IsActive BIT NOT NULL DEFAULT 1,    
+    CreatedAt DATETIME NOT NULL DEFAULT GETDATE() 
+);
+
+// Select Command
+Select * from Employees
